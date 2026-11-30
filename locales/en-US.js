@@ -1582,7 +1582,13 @@ window.XBOARD_TRANSLATIONS['en-US'] = {
       "discard_title": "Unsaved Changes",
       "discard_description": "This template has unsaved changes. Switching tabs will discard them.",
       "discard_confirm": "Discard",
-      "cancel": "Cancel"
+      "cancel": "Cancel",
+      "theme_label": "Template Theme",
+      "theme_default": "Simplified Chinese (default)",
+      "theme_default_tw": "Traditional Chinese (default_tw)",
+      "preview_subject": "Email Subject",
+      "notify_subject_hint": "For site notifications (e.g. ticket replies or mass emails), the caller's business subject is preserved. This subject is only used when no subject is provided or when sending test emails.",
+      "test_dialog_theme": "Target theme"
     }
   },
   "notice": {

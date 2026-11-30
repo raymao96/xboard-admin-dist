@@ -1587,7 +1587,13 @@ window.XBOARD_TRANSLATIONS['zh-CN'] = {
       "discard_title": "未保存的修改",
       "discard_description": "当前模板有未保存的修改，切换标签页将丢失这些修改。",
       "discard_confirm": "丢弃修改",
-      "cancel": "取消"
+      "cancel": "取消",
+      "theme_label": "模板套组",
+      "theme_default": "简体中文 (default)",
+      "theme_default_tw": "繁體中文 (default_tw)",
+      "preview_subject": "邮件主旨",
+      "notify_subject_hint": "站点通知在工单回复、群发邮件等场景会保留业务标题，此主旨仅在未提供标题或发送测试邮件时生效。",
+      "test_dialog_theme": "当前测试套组"
     }
   },
   "notice": {
