@@ -1723,6 +1723,8 @@ window.XBOARD_TRANSLATIONS['zh-CN'] = {
   },
   "traffic": {
     "trafficRecord": {
+      "node": "节点",
+      "unknownNode": "历史汇总",
       "title": "流量使用记录",
       "time": "时间",
       "upload": "上行流量",
@@ -1853,8 +1855,8 @@ window.XBOARD_TRANSLATIONS['zh-CN'] = {
         "tooltip": "流量扣费倍率"
       },
       "traffic": {
-        "title": "流量使用",
-        "tooltip": "节点流量使用情况，显示已用流量和限制",
+        "title": "本月流量",
+        "tooltip": "节点当月（自然月）流量使用情况，与仪表盘统计口径一致，每月1日自动重新统计",
         "total": "总流量",
         "used": "已用",
         "percentage": "使用率"
@@ -1924,7 +1926,7 @@ window.XBOARD_TRANSLATIONS['zh-CN'] = {
         "copy": "复制",
         "reset_traffic": {
           "title": "确认重置流量",
-          "description": "此操作将清零该节点的上传和下载流量，并解除禁用状态。确定要继续吗？",
+          "description": "此操作将归零该节点当月流量计数并解除超限停用状态，不影响仪表盘自然月流量统计。确定要继续吗？",
           "confirm": "重置流量"
         },
         "reset_traffic_success": "流量重置成功",
@@ -1984,7 +1986,7 @@ window.XBOARD_TRANSLATIONS['zh-CN'] = {
         "menu": "重置流量",
         "button": "重置 {{count}} 项流量",
         "title": "确认批量重置流量",
-        "description": "确定要重置选中的 {{count}} 个节点的流量吗？此操作将清零流量并解除禁用状态。",
+        "description": "确定要重置选中的 {{count}} 个节点的当月流量吗？此操作将归零节点当月计数并解除超限状态，不影响仪表盘自然月统计。",
         "confirm": "确认重置"
       },
       "batch_reset_traffic_success": "成功重置 {{count}} 个节点的流量",
@@ -2015,7 +2017,7 @@ window.XBOARD_TRANSLATIONS['zh-CN'] = {
       "traffic_limit": {
         "label": "流量限制",
         "placeholder": "0 表示不限制",
-        "hint": "设置节点流量上限（单位：GB），0 表示不限制",
+        "hint": "设置节点当月（自然月）流量上限（单位：GB），0 表示不限制，超限后当月自动暂停下发",
         "error_numeric": "流量限制必须是数字",
         "error_gte_zero": "流量限制必须大于或等于0"
       },

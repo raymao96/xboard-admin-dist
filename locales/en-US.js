@@ -1718,6 +1718,8 @@ window.XBOARD_TRANSLATIONS['en-US'] = {
   },
   "traffic": {
     "trafficRecord": {
+      "node": "Node",
+      "unknownNode": "Legacy Summary",
       "title": "Traffic Usage Records",
       "time": "Time",
       "upload": "Upload",
@@ -1873,8 +1875,8 @@ window.XBOARD_TRANSLATIONS['en-US'] = {
         "tooltip": "Traffic billing rate"
       },
       "traffic": {
-        "title": "Traffic Usage",
-        "tooltip": "Node traffic usage, showing used traffic and limit",
+        "title": "Monthly Traffic",
+        "tooltip": "Current calendar-month node traffic usage, aligned with dashboard stats and reset automatically on the 1st of each month",
         "total": "Total",
         "used": "Used",
         "percentage": "Usage"
@@ -1936,7 +1938,7 @@ window.XBOARD_TRANSLATIONS['en-US'] = {
         "copy": "Copy",
         "reset_traffic": {
           "title": "Confirm Reset Traffic",
-          "description": "This will reset the upload and download traffic to zero and unban the node. Are you sure you want to continue?",
+          "description": "This resets the node's current-month traffic counter and lifts any limit pause without affecting dashboard monthly stats. Continue?",
           "confirm": "Reset Traffic"
         },
         "reset_traffic_success": "Traffic reset successfully",
@@ -1996,7 +1998,7 @@ window.XBOARD_TRANSLATIONS['en-US'] = {
         "menu": "Reset traffic",
         "button": "Reset {{count}} traffic",
         "title": "Confirm Batch Reset Traffic",
-        "description": "Are you sure you want to reset traffic for the selected {{count}} nodes? This will clear traffic and unban the nodes.",
+        "description": "Reset current-month traffic for {{count}} selected nodes? This lifts limit pauses without affecting dashboard monthly stats.",
         "confirm": "Confirm Reset"
       },
       "batch_reset_traffic_success": "Successfully reset traffic for {{count}} nodes",
@@ -2027,7 +2029,7 @@ window.XBOARD_TRANSLATIONS['en-US'] = {
       "traffic_limit": {
         "label": "Traffic Limit",
         "placeholder": "0 means no limit",
-        "hint": "Set node traffic limit (unit: GB), 0 means no limit",
+        "hint": "Set node calendar-month traffic limit (GB), 0 for unlimited. Node pauses delivery when exceeded",
         "error_numeric": "Traffic limit must be a number",
         "error_gte_zero": "Traffic limit must be greater than or equal to 0"
       },
