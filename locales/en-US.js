@@ -1545,6 +1545,10 @@ window.XBOARD_TRANSLATIONS['en-US'] = {
       "surfboard": {
         "title": "Surfboard Template",
         "description": "Configure subscription template format for Surfboard"
+      },
+      "loon": {
+        "title": "Loon Template",
+        "description": "Configure Loon subscription template. Leave empty to output raw node list."
       }
     },
     "email_template": {

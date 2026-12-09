@@ -1550,6 +1550,10 @@ window.XBOARD_TRANSLATIONS['zh-CN'] = {
       "surfboard": {
         "title": "Surfboard 配置模版",
         "description": "配额 Surfboard 订阅模版"
+      },
+      "loon": {
+        "title": "Loon 配置模板",
+        "description": "配置 Loon 订阅模板，留空则输出纯节点列表"
       }
     },
     "email_template": {

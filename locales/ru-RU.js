@@ -1487,6 +1487,10 @@ window.XBOARD_TRANSLATIONS['ru-RU'] = {
       "surfboard": {
         "title": "Шаблон Surfboard",
         "description": "Формат конфига для Surfboard"
+      },
+      "loon": {
+        "title": "Шаблон Loon",
+        "description": "Настройка шаблона подписки Loon. Оставьте пустым для вывода списка узлов."
       }
     },
     "email_template": {
