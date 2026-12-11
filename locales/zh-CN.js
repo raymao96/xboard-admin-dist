@@ -2339,7 +2339,8 @@ window.XBOARD_TRANSLATIONS['zh-CN'] = {
           "type": {
             "label": "混淆实现",
             "placeholder": "选择混淆实现",
-            "salamander": "Salamander"
+            "salamander": "Salamander",
+            "gecko": "Gecko"
           },
           "password": {
             "label": "混淆密码",

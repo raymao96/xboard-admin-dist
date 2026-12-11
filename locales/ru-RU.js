@@ -2282,7 +2282,8 @@ window.XBOARD_TRANSLATIONS['ru-RU'] = {
           "type": {
             "label": "Obfuscation Implementation",
             "placeholder": "Select obfuscation implementation",
-            "salamander": "Salamander"
+            "salamander": "Salamander",
+            "gecko": "Gecko"
           },
           "password": {
             "label": "Obfuscation Password",
