@@ -3051,6 +3051,7 @@ window.XBOARD_TRANSLATIONS['zh-CN'] = {
       "status": "状态",
       "title": "标题",
       "category": "分类",
+      "language": "语言",
       "actions": "操作"
     },
     "form": {

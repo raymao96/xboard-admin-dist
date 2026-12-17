@@ -2952,6 +2952,7 @@ window.XBOARD_TRANSLATIONS['ru-RU'] = {
       "status": "Статус",
       "title": "Заголовок",
       "category": "Категория",
+      "language": "Язык",
       "actions": "Действия"
     },
     "form": {

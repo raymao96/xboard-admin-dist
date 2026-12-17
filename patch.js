@@ -72,6 +72,36 @@ function syncBundleCacheHash() {
     }
 }
 
+// 3. 依語系檔內容自動更新 index.html 中 locales/*.js 的快取版本號 (?v=<hash>)
+function syncLocaleCacheHashes() {
+    const indexPath = path.join(__dirname, 'index.html');
+    const localesDir = path.join(__dirname, 'locales');
+    if (!fs.existsSync(localesDir)) return;
+
+    let html = fs.readFileSync(indexPath, 'utf8');
+    let updatedCount = 0;
+
+    fs.readdirSync(localesDir).filter(f => f.endsWith('.js')).sort().forEach(file => {
+        const localePath = path.join(localesDir, file);
+        const hash = crypto.createHash('sha256').update(fs.readFileSync(localePath)).digest('hex').slice(0, 8);
+        const ref = `./locales/${file}`;
+        const pattern = new RegExp(ref.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '(?:\\?[^"\\s]*)?(?=")', 'g');
+        const nextHtml = html.replace(pattern, `${ref}?v=${hash}`);
+        if (nextHtml !== html) {
+            html = nextHtml;
+            updatedCount++;
+        }
+    });
+
+    if (updatedCount > 0) {
+        fs.writeFileSync(indexPath, html, 'utf8');
+        console.log(`[快取] 已更新 ${updatedCount} 個語系檔版本雜湊`);
+    } else {
+        console.log('[快取] 語系檔版本雜湊未變更');
+    }
+}
+
 syncBundleCacheHash();
+syncLocaleCacheHashes();
 
 console.log('--- 所有補丁處理完畢 ---');

@@ -3024,6 +3024,7 @@ window.XBOARD_TRANSLATIONS['en-US'] = {
       "status": "Status",
       "title": "Title",
       "category": "Category",
+      "language": "Language",
       "actions": "Actions"
     },
     "form": {
