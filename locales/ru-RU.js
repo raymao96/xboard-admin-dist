@@ -1664,6 +1664,7 @@ window.XBOARD_TRANSLATIONS['ru-RU'] = {
   },
   "traffic": {
     "trafficRecord": {
+      "dailyTotal": "Итого за день",
       "node": "Узел",
       "unknownNode": "Архивная сводка",
       "title": "Записи использования трафика",
