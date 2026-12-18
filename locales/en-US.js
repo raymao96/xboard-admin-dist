@@ -1722,6 +1722,7 @@ window.XBOARD_TRANSLATIONS['en-US'] = {
   },
   "traffic": {
     "trafficRecord": {
+      "dailyTotal": "Daily Total",
       "node": "Node",
       "unknownNode": "Legacy Summary",
       "title": "Traffic Usage Records",

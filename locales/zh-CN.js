@@ -1727,6 +1727,7 @@ window.XBOARD_TRANSLATIONS['zh-CN'] = {
   },
   "traffic": {
     "trafficRecord": {
+      "dailyTotal": "当日小计",
       "node": "节点",
       "unknownNode": "历史汇总",
       "title": "流量使用记录",
