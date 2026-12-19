@@ -2692,6 +2692,22 @@ window.XBOARD_TRANSLATIONS['ru-RU'] = {
     }
   },
   "ticket": {
+    "attachments": {
+      "expired": "Вложение истекло и удалено",
+      "load_failed": "Не удалось загрузить изображение",
+      "open_original": "Открыть оригинал в новой вкладке",
+      "close_preview": "Закрыть просмотр",
+      "preview_image": "Увеличить изображение",
+      "unknown_file": "Вложение без названия",
+      "upload_button": "Добавить фото",
+      "upload_hint": "Только JPG / JPEG / PNG, до 3 изображений, всего ≤ 10 МБ. Можно вставлять скриншоты.",
+      "remove": "Удалить",
+      "selected_summary": "Выбрано {{count}}/{{max}} · {{size}} / {{maxSize}}",
+      "invalid_type": "Поддерживаются только изображения JPG / JPEG / PNG",
+      "max_count": "Можно загрузить не более {{max}} изображений",
+      "max_size": "Общий размер изображений не может превышать {{maxSize}}",
+      "uploading": "Загрузка..."
+    },
     "visibility": {
       "normal_tab": "Обычные тикеты",
       "hidden_tab": "Скрытые тикеты",
