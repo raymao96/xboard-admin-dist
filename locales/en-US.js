@@ -2764,6 +2764,22 @@ window.XBOARD_TRANSLATIONS['en-US'] = {
     }
   },
   "ticket": {
+    "attachments": {
+      "expired": "Attachment expired and cleaned up",
+      "load_failed": "Failed to load image",
+      "open_original": "Open original in new tab",
+      "close_preview": "Close preview",
+      "preview_image": "View full image",
+      "unknown_file": "Untitled attachment",
+      "upload_button": "Add images",
+      "upload_hint": "JPG / JPEG / PNG only, up to 3 images, 10 MB total. Paste screenshots directly.",
+      "remove": "Remove",
+      "selected_summary": "{{count}}/{{max}} selected · {{size}} / {{maxSize}}",
+      "invalid_type": "Only JPG / JPEG / PNG images are supported",
+      "max_count": "You can upload up to {{max}} images",
+      "max_size": "Total image size cannot exceed {{maxSize}}",
+      "uploading": "Uploading..."
+    },
     "visibility": {
       "normal_tab": "Regular Tickets",
       "hidden_tab": "Hidden Tickets",

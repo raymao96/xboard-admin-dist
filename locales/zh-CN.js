@@ -2793,6 +2793,22 @@ window.XBOARD_TRANSLATIONS['zh-CN'] = {
     }
   },
   "ticket": {
+    "attachments": {
+      "expired": "附件已过期清理",
+      "load_failed": "图片加载失败",
+      "open_original": "新标签页打开原图",
+      "close_preview": "关闭预览",
+      "preview_image": "查看大图",
+      "unknown_file": "未命名附件",
+      "upload_button": "选择图片",
+      "upload_hint": "支持 JPG / JPEG / PNG，最多 3 张，合计 ≤ 10 MB，可直接粘贴截图",
+      "remove": "移除",
+      "selected_summary": "已选 {{count}}/{{max}} 张 · {{size}} / {{maxSize}}",
+      "invalid_type": "仅支持 JPG / JPEG / PNG 格式的图片",
+      "max_count": "最多只能上传 {{max}} 张图片",
+      "max_size": "图片总大小不能超过 {{maxSize}}",
+      "uploading": "上传中..."
+    },
     "visibility": {
       "normal_tab": "普通工单",
       "hidden_tab": "隐藏工单",
