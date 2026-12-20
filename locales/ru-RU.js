@@ -2952,6 +2952,7 @@ window.XBOARD_TRANSLATIONS['ru-RU'] = {
       "status": "Статус",
       "title": "Заголовок",
       "category": "Категория",
+      "language": "Язык",
       "actions": "Действия"
     },
     "form": {
@@ -2981,7 +2982,11 @@ window.XBOARD_TRANSLATIONS['ru-RU'] = {
       "deleteConfirm": "Подтверждение удаления",
       "deleteDescription": "Это действие навсегда удалит статью из базы знаний. Вы уверены, что хотите продолжить?",
       "deleteButton": "Удалить",
-      "operationSuccess": "Операция выполнена успешно"
+      "operationSuccess": "Операция выполнена успешно",
+      "unsavedConfirm": "Несохраненные изменения",
+      "unsavedDescription": "У вас есть несохраненные изменения. Вы уверены, что хотите отменить их и выйти?",
+      "continueEditing": "Продолжить редактирование",
+      "discardChanges": "Отменить изменения"
     },
     "toolbar": {
       "searchPlaceholder": "Поиск по базе знаний...",

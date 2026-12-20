@@ -3024,6 +3024,7 @@ window.XBOARD_TRANSLATIONS['en-US'] = {
       "status": "Status",
       "title": "Title",
       "category": "Category",
+      "language": "Language",
       "actions": "Actions"
     },
     "form": {
@@ -3053,7 +3054,11 @@ window.XBOARD_TRANSLATIONS['en-US'] = {
       "deleteConfirm": "Confirm Delete",
       "deleteDescription": "This action will permanently delete this knowledge base record and cannot be recovered. Are you sure you want to continue?",
       "deleteButton": "Delete",
-      "operationSuccess": "Operation Successful"
+      "operationSuccess": "Operation Successful",
+      "unsavedConfirm": "Unsaved Changes",
+      "unsavedDescription": "You have unsaved changes. Are you sure you want to discard them and leave?",
+      "continueEditing": "Continue Editing",
+      "discardChanges": "Discard Changes"
     },
     "toolbar": {
       "searchPlaceholder": "Search knowledge...",

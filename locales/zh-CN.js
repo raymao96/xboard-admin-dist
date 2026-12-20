@@ -3051,6 +3051,7 @@ window.XBOARD_TRANSLATIONS['zh-CN'] = {
       "status": "状态",
       "title": "标题",
       "category": "分类",
+      "language": "语言",
       "actions": "操作"
     },
     "form": {
@@ -3080,7 +3081,11 @@ window.XBOARD_TRANSLATIONS['zh-CN'] = {
       "deleteConfirm": "确认删除",
       "deleteDescription": "此操作将永久删除该知识库记录，删除后无法恢复。确定要继续吗？",
       "deleteButton": "删除",
-      "operationSuccess": "操作成功"
+      "operationSuccess": "操作成功",
+      "unsavedConfirm": "未保存的更改",
+      "unsavedDescription": "您有尚未保存的更改，确定要放弃并离开吗？",
+      "continueEditing": "继续编辑",
+      "discardChanges": "放弃更改"
     },
     "toolbar": {
       "searchPlaceholder": "搜索知识...",
