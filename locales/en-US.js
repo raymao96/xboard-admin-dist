@@ -3432,6 +3432,12 @@ window.XBOARD_TRANSLATIONS['en-US'] = {
     "table": {
       "columns": {
         "tradeNo": "Order No.",
+        "paymentDeleted": "Deleted",
+        "paymentEmpty": "Unselected",
+        "paymentFree": "Credit / Free",
+        "paymentBalance": "Balance",
+        "paymentManual": "Manual",
+        "paymentMethod": "Payment",
         "noRemarks": "None",
         "userRemarks": "Remarks",
         "type": "Type",

@@ -3360,6 +3360,12 @@ window.XBOARD_TRANSLATIONS['ru-RU'] = {
     "table": {
       "columns": {
         "tradeNo": "№ Заказа",
+        "paymentDeleted": "Удален",
+        "paymentEmpty": "Не выбрано",
+        "paymentFree": "Зачет / 0",
+        "paymentBalance": "Баланс",
+        "paymentManual": "Вручную",
+        "paymentMethod": "Оплата",
         "noRemarks": "Нет",
         "userRemarks": "Примечание",
         "type": "Тип",

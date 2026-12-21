@@ -3447,6 +3447,12 @@ window.XBOARD_TRANSLATIONS['zh-CN'] = {
     "table": {
       "columns": {
         "tradeNo": "订单号",
+        "paymentDeleted": "已删除",
+        "paymentEmpty": "未选择",
+        "paymentFree": "折抵 / 0元",
+        "paymentBalance": "余额支付",
+        "paymentManual": "手动开通",
+        "paymentMethod": "付款方式",
         "noRemarks": "无",
         "userRemarks": "备注",
         "type": "类型",
